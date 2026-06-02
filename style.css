@@ -1,0 +1,132 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+
+    background-image:url("https://imgs.search.brave.com/pcSgbIVIuZInIFq_LQOJTKu9jvwlb10VZSnKwmDvszw/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJjYXZlLmNv/bS93cC93cDIwODEw/MzAuanBn");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:20px;
+}
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,0.5);
+    z-index:-1;
+}
+
+.todo-container{
+    width:100%;
+    max-width:550px;
+
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    border-radius:20px;
+    padding:30px;
+
+    box-shadow:0 8px 32px rgba(0,0,0,0.35);
+}
+
+h1{
+    text-align:center;
+    color:white;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#f1f1f1;
+    margin-bottom:25px;
+}
+
+form{
+    display:flex;
+    gap:10px;
+    margin-bottom:25px;
+}
+
+#todo-input{
+    flex:1;
+    padding:14px;
+    border:none;
+    outline:none;
+    border-radius:12px;
+    font-size:16px;
+}
+
+button{
+    padding:14px 20px;
+    border:none;
+    border-radius:12px;
+    background:#ff6b00;
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#e65c00;
+}
+
+.todo-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    background:rgba(255,255,255,0.2);
+    padding:15px;
+    border-radius:12px;
+
+    margin-bottom:12px;
+}
+
+.todo-text{
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.completed{
+    text-decoration:line-through;
+    opacity:0.6;
+}
+
+.delete-btn{
+    background:#ff3b3b;
+    padding:8px 12px;
+}
+
+.delete-btn:hover{
+    background:#d90429;
+}
+
+@media(max-width:600px){
+
+    form{
+        flex-direction:column;
+    }
+
+    button{
+        width:100%;
+    }
+}
